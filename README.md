@@ -54,6 +54,11 @@ coding-list-test/
 │       └── pages.json                # ✦ 자동 생성 — 직접 수정 금지
 │
 ├── src/
+│   ├── assets/                       # Vite 초기 스캐폴딩 잔재 (미사용)
+│   │   ├── hero.png
+│   │   ├── javascript.svg
+│   │   └── vite.svg
+│   │
 │   ├── pages/                        # 퍼블리싱 HTML 파일 (현재 29개)
 │   │   ├── main.html
 │   │   ├── login.html
@@ -293,7 +298,8 @@ npm run preview
 
 ```
 main.js
-  ├── store.js        fetchData, getFilteredPages, getCategories,
+  ├── store.js        store (공유 상태 객체),
+  │                   fetchData, getFilteredPages, getCategories,
   │                   getPageById, getStats,
   │                   saveRecentPage, getRecentPages       ← localStorage
   │
