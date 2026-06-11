@@ -18,9 +18,6 @@ const DIST = path.join(ROOT, 'dist');
 const PUBLIC = path.join(ROOT, 'public');
 const ASSETS = path.join(DIST, 'assets');
 
-// GitHub Pages 배포 경로. 저장소 이름과 일치해야 함.
-const BASE_PATH = '/coding-list';
-
 const hash8 = (str) => crypto.createHash('sha256').update(str).digest('hex').slice(0, 8);
 
 function copyDirSync(src, dest) {
@@ -106,12 +103,8 @@ async function build() {
       '',
     )
     .replace(
-      "var __BASE_PATH__ = '';",
-      `var __BASE_PATH__ = '${BASE_PATH}';`,
-    )
-    .replace(
       '</head>',
-      `  <script type="module" crossorigin src="${BASE_PATH}/assets/${jsFileName}"></script>\n  <link rel="stylesheet" crossorigin href="${BASE_PATH}/assets/${cssFileName}">\n</head>`,
+      `  <script type="module" crossorigin src="/assets/${jsFileName}"></script>\n  <link rel="stylesheet" crossorigin href="/assets/${cssFileName}">\n</head>`,
     );
 
   fs.writeFileSync(path.join(DIST, 'index.html'), distHtml, 'utf-8');

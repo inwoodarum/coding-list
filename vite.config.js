@@ -50,8 +50,6 @@ function pageScanPlugin() {
   };
 }
 
-export default defineConfig(({ command }) => ({
-  // dev: root(/) 서빙, preview/build: GitHub Pages 경로(/coding-list/)에 맞춤
-  base: command === 'serve' ? '/' : '/coding-list/',
+export default defineConfig({
   plugins: [pageScanPlugin()],
-}));
+});

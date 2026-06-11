@@ -37,7 +37,7 @@ const getRecentPages = () => {
 };
 
 const fetchData = async () => {
-  const res = await fetch(__BASE_PATH__ + '/data/pages.json');
+  const res = await fetch('/data/pages.json');
   if (!res.ok) throw new Error('데이터 로드 실패');
   store.data = await res.json();
 };
