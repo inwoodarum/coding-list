@@ -126,7 +126,7 @@ const renderDetail = () => {
   `).join('');
 
   el('previewUrlText').textContent = page.url;
-  el('previewFrame').src = page.url;
+  el('previewFrame').src = __BASE_PATH__ + page.url;
 };
 
 const renderRecentPages = () => {

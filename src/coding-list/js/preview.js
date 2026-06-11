@@ -10,7 +10,7 @@ const showToast = (msg) => {
 const copyUrl = () => {
   const page = getPageById(store.selectedId);
   if (!page) return;
-  const url = `${location.origin}${page.url}`;
+  const url = `${location.origin}${__BASE_PATH__}${page.url}`;
   navigator.clipboard.writeText(url)
     .then(() => showToast('URL이 복사되었습니다.'))
     .catch(() => showToast('복사에 실패했습니다.'));
@@ -19,13 +19,13 @@ const copyUrl = () => {
 const openNewTab = () => {
   const page = getPageById(store.selectedId);
   if (!page) return;
-  window.open(page.url, '_blank');
+  window.open(__BASE_PATH__ + page.url, '_blank');
 };
 
 const goPage = () => {
   const page = getPageById(store.selectedId);
   if (!page) return;
-  location.href = page.url;
+  location.href = __BASE_PATH__ + page.url;
 };
 
 const bindPreviewActions = () => {
