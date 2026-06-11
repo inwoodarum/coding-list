@@ -1,0 +1,16 @@
+{
+  "name": "coding-list-test",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/custom-build.mjs && node scripts/copy-pages.mjs",
+    "preview": "vite preview",
+    "scan": "node scripts/generate-pages.mjs",
+    "migrate": "node scripts/migrate-meta.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.0.12"
+  }
+}

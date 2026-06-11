@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding List</title>
+  <link rel="stylesheet" href="/src/coding-list/css/reset.css" />
+  <link rel="stylesheet" href="/src/coding-list/css/variables.css" />
+  <link rel="stylesheet" href="/src/coding-list/css/layout.css" />
+  <link rel="stylesheet" href="/src/coding-list/css/components.css" />
+  <link rel="stylesheet" href="/src/coding-list/css/responsive.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-brand">
+      <strong class="header-logo">Coding List</strong>
+      <span class="header-project" id="headerProject"></span>
+    </div>
+    <div class="header-stats" id="headerStats"></div>
+  </header>
+
+  <div class="app-layout">
+
+    <aside class="app-sidebar">
+      <div class="sidebar-controls">
+        <div class="search-wrap">
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="페이지 검색..."
+            autocomplete="off"
+          />
+        </div>
+        <div class="filter-row">
+          <select id="statusFilter" class="filter-select">
+            <option value="">전체 상태</option>
+            <option value="대기">대기</option>
+            <option value="진행중">진행중</option>
+            <option value="검수중">검수중</option>
+            <option value="수정중">수정중</option>
+            <option value="완료">완료</option>
+          </select>
+          <select id="categoryFilter" class="filter-select">
+            <option value="">전체 카테고리</option>
+          </select>
+        </div>
+      </div>
+      <section class="recent-section" id="recentSection"></section>
+      <nav class="page-nav" id="pageNav"></nav>
+    </aside>
+
+    <main class="app-main">
+
+      <!-- 페이지 선택 시 상단에 표시 -->
+      <div class="detail-panel-wrap" id="detailPanelWrap" hidden>
+        <div class="detail-panel">
+          <div class="detail-top">
+            <div class="detail-heading">
+              <h2 class="detail-name" id="detailName"></h2>
+              <span class="status-badge" id="detailBadge"></span>
+            </div>
+            <div class="detail-actions">
+              <button class="btn btn-ghost" id="btnCopyUrl" type="button">URL 복사</button>
+              <button class="btn btn-ghost" id="btnNewTab" type="button">새 탭 열기</button>
+              <button class="btn btn-primary" id="btnGoPage" type="button">페이지 이동</button>
+            </div>
+          </div>
+          <dl class="detail-meta" id="detailMeta"></dl>
+        </div>
+      </div>
+
+      <!-- 미리보기 패널: 항상 표시 -->
+      <div class="preview-panel">
+        <div class="preview-toolbar">
+          <span class="preview-label">미리보기</span>
+          <span class="preview-url-text" id="previewUrlText"></span>
+        </div>
+        <div class="preview-frame-wrap">
+          <div class="main-empty" id="mainEmpty">
+            <p class="empty-msg">좌측 목록에서 페이지를 선택하세요.</p>
+          </div>
+          <iframe
+            id="previewFrame"
+            class="preview-frame"
+            title="페이지 미리보기"
+            sandbox="allow-same-origin allow-scripts"
+            hidden
+          ></iframe>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/src/coding-list/js/main.js"></script>
+</body>
+</html>

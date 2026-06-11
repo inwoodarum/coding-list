@@ -1,0 +1,76 @@
+/* Tablet: 1024px 이하 */
+@media (max-width: 1024px) {
+  :root { --sidebar-w: 220px; }
+
+  .header-stats { gap: var(--sp-md); }
+
+  .progress-bar { width: 70px; }
+
+  .stat-item:nth-child(n+4) { display: none; }
+}
+
+/* Mobile: 768px 이하 */
+@media (max-width: 768px) {
+  :root {
+    --sidebar-w: 100%;
+    --header-h: 48px;
+  }
+
+  .header-project { display: none; }
+
+  .header-stats { display: none; }
+
+  .app-layout {
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+  }
+
+  .app-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--clr-border);
+    max-height: 300px;
+  }
+
+  .app-main {
+    overflow: visible;
+  }
+
+  .main-content {
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  .detail-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .detail-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .detail-meta {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .preview-frame-wrap {
+    height: 280px;
+    flex: none;
+  }
+}
+
+/* Small mobile: 480px 이하 */
+@media (max-width: 480px) {
+  .detail-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-actions {
+    flex-wrap: wrap;
+  }
+
+  .btn { font-size: 12px; padding: 0 10px; }
+}

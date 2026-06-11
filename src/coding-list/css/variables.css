@@ -1,0 +1,56 @@
+:root {
+  /* Color */
+  --clr-bg: #f0f2f5;
+  --clr-surface: #ffffff;
+  --clr-border: #e5e7eb;
+  --clr-border-light: #f3f4f6;
+  --clr-text-primary: #111827;
+  --clr-text-secondary: #6b7280;
+  --clr-text-muted: #9ca3af;
+  --clr-primary: #2563eb;
+  --clr-primary-hover: #1d4ed8;
+
+  /* Status */
+  --s-wait-text: #6b7280;
+  --s-wait-bg: #f3f4f6;
+  --s-wait-border: #d1d5db;
+
+  --s-progress-text: #2563eb;
+  --s-progress-bg: #eff6ff;
+  --s-progress-border: #bfdbfe;
+
+  --s-review-text: #d97706;
+  --s-review-bg: #fffbeb;
+  --s-review-border: #fde68a;
+
+  --s-fix-text: #dc2626;
+  --s-fix-bg: #fef2f2;
+  --s-fix-border: #fecaca;
+
+  --s-done-text: #059669;
+  --s-done-bg: #ecfdf5;
+  --s-done-border: #a7f3d0;
+
+  /* Layout */
+  --sidebar-w: 270px;
+  --header-h: 56px;
+
+  /* Space */
+  --sp-xs: 4px;
+  --sp-sm: 8px;
+  --sp-md: 16px;
+  --sp-lg: 24px;
+  --sp-xl: 32px;
+
+  /* Radius */
+  --r-sm: 4px;
+  --r-md: 6px;
+  --r-lg: 10px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,.10);
+
+  /* Font */
+  --font-family: 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+}

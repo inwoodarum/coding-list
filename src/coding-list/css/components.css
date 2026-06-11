@@ -1,0 +1,109 @@
+/* ──────────────────────────────────────
+   Buttons
+────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  padding: 0 14px;
+  border-radius: var(--r-md);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background .15s, border-color .15s, color .15s;
+}
+
+.btn-primary {
+  background: var(--clr-primary);
+  color: #fff;
+  border: 1px solid var(--clr-primary);
+}
+
+.btn-primary:hover { background: var(--clr-primary-hover); border-color: var(--clr-primary-hover); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--clr-text-secondary);
+  border: 1px solid var(--clr-border);
+}
+
+.btn-ghost:hover { background: var(--clr-bg); color: var(--clr-text-primary); }
+
+/* ──────────────────────────────────────
+   Status Badge
+────────────────────────────────────── */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.status-badge[data-status="대기"] {
+  color: var(--s-wait-text);
+  background: var(--s-wait-bg);
+  border-color: var(--s-wait-border);
+}
+
+.status-badge[data-status="진행중"] {
+  color: var(--s-progress-text);
+  background: var(--s-progress-bg);
+  border-color: var(--s-progress-border);
+}
+
+.status-badge[data-status="검수중"] {
+  color: var(--s-review-text);
+  background: var(--s-review-bg);
+  border-color: var(--s-review-border);
+}
+
+.status-badge[data-status="수정중"] {
+  color: var(--s-fix-text);
+  background: var(--s-fix-bg);
+  border-color: var(--s-fix-border);
+}
+
+.status-badge[data-status="완료"] {
+  color: var(--s-done-text);
+  background: var(--s-done-bg);
+  border-color: var(--s-done-border);
+}
+
+/* Sidebar item badge (smaller) */
+.page-item .status-badge {
+  height: 18px;
+  padding: 0 6px;
+  font-size: 10px;
+}
+
+/* ──────────────────────────────────────
+   Toast
+────────────────────────────────────── */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(8px);
+  background: #1f2937;
+  color: #fff;
+  font-size: 13px;
+  padding: 10px 20px;
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-md);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .2s, transform .2s;
+  white-space: nowrap;
+  z-index: 9999;
+}
+
+.toast.is-show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
